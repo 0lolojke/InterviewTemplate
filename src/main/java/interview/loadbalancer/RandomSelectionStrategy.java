@@ -9,4 +9,9 @@ public class RandomSelectionStrategy implements SelectionStrategy {
     public int select(List<String> addresses) {
         return ThreadLocalRandom.current().nextInt(addresses.size());
     }
+
+    @Override
+    public int select(int poolSize) {
+        return ThreadLocalRandom.current().nextInt(poolSize);
+    }
 }

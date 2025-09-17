@@ -4,4 +4,6 @@ import java.util.List;
 
 public interface SelectionStrategy {
     int select(List<String> addresses);
+
+    int select(int poolSize);
 }

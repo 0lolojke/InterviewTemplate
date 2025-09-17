@@ -1,8 +1,6 @@
 package interview.loadbalancer;
 
-import java.util.ArrayList;
 import java.util.List;
-import java.util.concurrent.ThreadLocalRandom;
 
 public class LoadBalancer {
 
@@ -35,7 +33,7 @@ public class LoadBalancer {
     }
 
     protected List<String> getAllAddresses() {
-        return new ArrayList<>(addresses);
+        return List.copyOf(addresses);
     }
 
     private boolean isValidAddress(String address) {
